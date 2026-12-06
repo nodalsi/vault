@@ -1,4 +1,4 @@
-<p align="center"><img src="media/nodal-vault.png" alt="A card with a red lock: Nodal Vault, coming soon." width="100%"></p>
+<p align="center"><img src="media/vault.webp" alt="Screenshot of nodaltrace.si/vault: a lock above "Nodal Vault"." width="100%"></p>
 
 # Nodal Vault
 
