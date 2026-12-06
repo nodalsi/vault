@@ -1,3 +1,5 @@
+<p align="center"><img src="media/nodal-vault.png" alt="A card with a red lock: Nodal Vault, coming soon." width="100%"></p>
+
 # Nodal Vault
 
 Coming soon.
